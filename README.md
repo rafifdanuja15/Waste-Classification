@@ -204,6 +204,6 @@ This project was developed for educational purposes (Dicoding submission). Feel 
 
 <div align="center">
 
-Made with ❤️ by **Muhammad Rafif Danuja** · IPB University
+Made by **Muhammad Rafif Danuja** · IPB University
 
 </div>
